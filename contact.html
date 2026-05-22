@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Abel Vera</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo">Abel Vera</a>
+    <ul class="nav-links">
+      <li><a href="index.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu">
+    <a href="index.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <main class="page">
+    <div class="contact-wrapper">
+
+      <!-- LEFT: info -->
+      <div class="contact-left">
+        <h1>Let's<br><em>Connect.</em></h1>
+        <p>
+          Open to full-time roles, freelance projects, and
+          collaborations. Reach out and I'll get back to you promptly.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:john@example.com" class="contact-link-item">
+            <div>
+              <div class="contact-link-label">Email</div>
+              <div class="contact-link-value">john@example.com</div>
+            </div>
+            <span class="contact-arrow">→</span>
+          </a>
+          <a href="https://github.com/abel-vera" target="_blank" class="contact-link-item">
+            <div>
+              <div class="contact-link-label">GitHub</div>
+              <div class="contact-link-value">github.com/abel-vera</div>
+            </div>
+            <span class="contact-arrow">→</span>
+          </a>
+          <a href="https://www.linkedin.com/in/abel-vera-601316384" target="_blank" class="contact-link-item">
+            <div>
+              <div class="contact-link-label">LinkedIn</div>
+              <div class="contact-link-value">linkedin.com/in/abelvera</div>
+            </div>
+            <span class="contact-arrow">→</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT: form -->
+      <!-- Note: for a static site the form won't submit by default.
+           When ready, hook it up to Formspree (free) or EmailJS. -->
+      <div class="contact-form">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Jane Smith" />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="jane@example.com" />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="Tell me about your project or opportunity…"></textarea>
+        </div>
+        <button class="btn btn-primary" style="width:100%;justify-content:center;">
+          Send Message →
+        </button>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-name">Abel Vera</span>
+    <span class="footer-copy">© 2026</span>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
